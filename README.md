@@ -1,7 +1,7 @@
 # Food-Crisis-Analysis
 # Quick Bite | Operational Logistics & Revenue Recovery 
 
-# Buissness problem
+# Busisness problem
 During a severe monsoon crisis, Quick Bite’s food delivery fulfillment network faced sudden, critical operational blockages due to widespread urban waterlogging and flash supply chain disruptions. While consumer demand remained highly stable (tracked via active user app sessions), completed transaction volume collapsed overnight. 
 
 This 5-tab interactive Power BI dashboard acts as an executive diagnostic tool. It shifts corporate strategy from reactive firefighting to data-driven capital deployment—isolating exactly where gross revenue bleed out, identifying premium restaurant partners at risk of churning, tracking customer sentiment decay, and providing the marketing team with a surgical map for promotional spend.
@@ -71,4 +71,4 @@ Every tab features a synchronized, container-based filter panel :
 3. Infrastructure Refocus: Physical capital allocation for hub renovations (waterproofing, driver relief stations) must follow the exact breakdown order established by the Absolute Revenue Bleed Matrix on Tab 6 to insulate the system against future weather anomalies.
 
 ---
-*Developed by Peter Pandey, Senior Business Intelligence Analyst.*
+*Developed by Kiran Bhatt, Senior Business Analyst.*
