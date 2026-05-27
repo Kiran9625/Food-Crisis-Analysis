@@ -1,5 +1,5 @@
 # Food-Crisis-Analysis
-# Quick Bite | Operational Logistics & Revenue Recovery Command Center
+# Quick Bite | Operational Logistics & Revenue Recovery 
 
 # Buissness problem
 During a severe monsoon crisis, Quick Bite’s food delivery fulfillment network faced sudden, critical operational blockages due to widespread urban waterlogging and flash supply chain disruptions. While consumer demand remained highly stable (tracked via active user app sessions), completed transaction volume collapsed overnight. 
