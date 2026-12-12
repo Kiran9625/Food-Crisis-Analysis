@@ -71,4 +71,4 @@ Every tab features a synchronized, container-based filter panel :
 3. Infrastructure Refocus: Physical capital allocation for hub renovations (waterproofing, driver relief stations) must follow the exact breakdown order established by the Absolute Revenue Bleed Matrix on Tab 6 to insulate the system against future weather anomalies.
 
 ---
-*Developed by Kiran Bhatt, Senior Business Analyst.*
+*Developed by Kiran Bhatt, Aspiring Business Analyst*
